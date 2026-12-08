@@ -97,6 +97,16 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
 .foot{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
 @media(max-width:760px){.coi .grid{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}.sumbadges{display:none}}
 @media print{.controls,.cards .pick{display:none}.panel{display:block!important}.cards{display:none}details.dim{break-inside:avoid}}
+
+.panel-inst{--stage-line:#cdd7e6}
+.panel-learn{--stage-line:#ecd9e4}
+.stage{margin:26px 0 2px;padding-left:14px;border-left:3px solid var(--stage-line)}
+.stage:first-of-type{margin-top:12px}
+.stage>.dim{margin:8px 0}
+.stage-label{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:2px 0 7px}
+.stage.cont{border-left-style:dashed}
+.stage.cont .stage-label{color:var(--muted)}
+@media print{.stage{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -116,7 +126,7 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <tr><th>Learner experiences <span style="font-weight:400;text-transform:none;letter-spacing:0">(Learning Model)</span></th><th>Institution designs <span style="font-weight:400;text-transform:none;letter-spacing:0">(Instructional Model)</span></th><th>CoI presence</th></tr>
     <tr><td class="learner"><b>Connect</b> — activate prior knowledge, strengths, goals</td><td class="inst"><b>Align</b> — define outcomes; connect to goals &amp; relevance</td><td>Teaching · Social</td></tr>
     <tr><td class="learner"><b>Explore</b> — acquire &amp; construct understanding</td><td class="inst"><b>Structure + Engage</b> — sequence, present, activate thinking</td><td>Cognitive · Teaching</td></tr>
-    <tr><td class="learner"><b>Practice</b> — retrieve, apply, interact</td><td class="inst"><b>Apply + Support</b> — scaffold, facilitate, give feedback</td><td>Cognitive · Social · Teaching</td></tr>
+    <tr><td class="learner"><b>Practice</b> — retrieve, apply, interact</td><td class="inst"><b>Support + Apply</b> — scaffold, facilitate, give feedback</td><td>Cognitive · Social · Teaching</td></tr>
     <tr><td class="learner"><b>Demonstrate</b> — make learning visible</td><td class="inst"><b>Assess</b> — aligned, authentic assessment &amp; feedback</td><td>Cognitive · Teaching</td></tr>
     <tr><td class="learner"><b>Transfer</b> — apply beyond the course</td><td class="inst"><b>Transfer</b> — design for retention &amp; application</td><td>Cognitive</td></tr>
     <tr><td class="learner"><b>Regulate</b> — monitor &amp; direct learning <em>(throughout)</em></td><td class="inst"><b>Support for self-regulation</b> <em>(throughout)</em></td><td>Learning presence</td></tr>
@@ -155,7 +165,7 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
 <rect x="872.0" y="196" width="176" height="78" rx="12" fill="#f6ecf3" stroke="#7a2f5e" stroke-width="1.5"/><text x="960" y="221" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7a2f5e">Integrate &amp; Transfer</text><text x="960" y="240" text-anchor="middle" font-size="11" fill="#6b7890">Apply beyond</text><text x="960" y="255" text-anchor="middle" font-size="11" fill="#6b7890">the course</text>
 <rect x="72.0" y="338" width="176" height="78" rx="12" fill="#e8eef7" stroke="#1f3a63" stroke-width="1.5"/><text x="160" y="363" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f3a63">Align</text><text x="160" y="382" text-anchor="middle" font-size="11" fill="#6b7890">Define outcomes;</text><text x="160" y="397" text-anchor="middle" font-size="11" fill="#6b7890">connect to goals</text>
 <rect x="272.0" y="338" width="176" height="78" rx="12" fill="#e8eef7" stroke="#1f3a63" stroke-width="1.5"/><text x="360" y="363" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f3a63">Structure + Engage</text><text x="360" y="382" text-anchor="middle" font-size="11" fill="#6b7890">Sequence content</text><text x="360" y="397" text-anchor="middle" font-size="11" fill="#6b7890">&amp; activate thinking</text>
-<rect x="472.0" y="338" width="176" height="78" rx="12" fill="#e8eef7" stroke="#1f3a63" stroke-width="1.5"/><text x="560" y="363" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f3a63">Apply + Support</text><text x="560" y="382" text-anchor="middle" font-size="11" fill="#6b7890">Scaffold, facilitate,</text><text x="560" y="397" text-anchor="middle" font-size="11" fill="#6b7890">give feedback</text>
+<rect x="472.0" y="338" width="176" height="78" rx="12" fill="#e8eef7" stroke="#1f3a63" stroke-width="1.5"/><text x="560" y="363" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f3a63">Support + Apply</text><text x="560" y="382" text-anchor="middle" font-size="11" fill="#6b7890">Scaffold, facilitate,</text><text x="560" y="397" text-anchor="middle" font-size="11" fill="#6b7890">give feedback</text>
 <rect x="672.0" y="338" width="176" height="78" rx="12" fill="#e8eef7" stroke="#1f3a63" stroke-width="1.5"/><text x="760" y="363" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f3a63">Assess</text><text x="760" y="382" text-anchor="middle" font-size="11" fill="#6b7890">Aligned, authentic</text><text x="760" y="397" text-anchor="middle" font-size="11" fill="#6b7890">assessment</text>
 <rect x="872.0" y="338" width="176" height="78" rx="12" fill="#e8eef7" stroke="#1f3a63" stroke-width="1.5"/><text x="960" y="363" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f3a63">Transfer</text><text x="960" y="382" text-anchor="middle" font-size="11" fill="#6b7890">Design for retention</text><text x="960" y="397" text-anchor="middle" font-size="11" fill="#6b7890">&amp; transfer</text>
 <line x1="160" y1="276" x2="160" y2="336" stroke="#9aa4b2" stroke-width="1.6" marker-start="url(#arr)" marker-end="url(#arr)"/>
@@ -210,7 +220,7 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <span class="pick">● Viewing</span>
     <span class="ct">How the university designs</span>
     <h3>Instructional Model</h3>
-    <p>How CityU designs and facilitates learning experiences for working adults, online and hybrid.</p>
+    <p>How CityU designs and facilitates learning experiences for adult learners.</p>
     <div class="arc">ALIGN → ENGAGE → APPLY → ASSESS → IMPROVE</div>
   </button>
   <button class="card learn" role="tab" aria-selected="false" aria-controls="panel-learn" id="tab-learn" onclick="pick('learn')">
@@ -232,6 +242,9 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
 </div>
 
 <!-- DIM 1 ALIGN / DEFINE -->
+
+<div class="stage">
+<div class="stage-label">CONNECT</div>
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -255,8 +268,9 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Institutional expectation:</b> every activity and assessment has a defensible link to one or more outcomes.</div>
   </div>
 </details>
-
-<!-- DIM 2 STRUCTURE -->
+</div>
+<div class="stage">
+<div class="stage-label">EXPLORE</div>
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -280,8 +294,6 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Institutional expectation:</b> content is organized around how students build knowledge, not around how faculty traditionally present a discipline.</div>
   </div>
 </details>
-
-<!-- DIM 3 ENGAGE -->
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -305,8 +317,9 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Institutional expectation:</b> students regularly think with, work with, and apply the knowledge they are expected to learn.</div>
   </div>
 </details>
-
-<!-- DIM 4 SUPPORT -->
+</div>
+<div class="stage">
+<div class="stage-label">PRACTICE</div>
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -331,8 +344,6 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Institutional expectation:</b> every course provides enough structure, guidance, and presence to help students become increasingly capable and independent.</div>
   </div>
 </details>
-
-<!-- DIM 5 APPLY -->
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -356,8 +367,9 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Institutional expectation:</b> every course connects theory to practice through at least one authentic, transferable application.</div>
   </div>
 </details>
-
-<!-- DIM 6 ASSESS -->
+</div>
+<div class="stage">
+<div class="stage-label">DEMONSTRATE</div>
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -382,8 +394,9 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Institutional expectation:</b> assessment yields valid evidence of learning and contributes to the learning it measures.</div>
   </div>
 </details>
-
-<!-- DIM 7 TRANSFER -->
+</div>
+<div class="stage">
+<div class="stage-label">TRANSFER</div>
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -407,8 +420,9 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Institutional expectation:</b> course design intentionally creates opportunities to use knowledge beyond the context in which it was first learned.</div>
   </div>
 </details>
-
-<!-- WRAPPER IMPROVE -->
+</div>
+<div class="stage cont">
+<div class="stage-label cont">RUNS THROUGHOUT</div>
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -431,8 +445,7 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Institutional expectation:</b> course quality is judged by designed effectiveness and evidence of learning, not by a checklist of present components.</div>
   </div>
 </details>
-
-<!-- CROSS-CUTTING -->
+</div>
 <h2 class="section">Cross-cutting design principles</h2>
 <p class="lead">These apply across every dimension above — they are how the dimensions are implemented, not separate stages.</p>
 <table class="mx">
@@ -455,9 +468,11 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
   <tr><td>Structure</td><td>Predictable modules, navigation, sequenced content</td><td>Intentional coordination of online and in-person work</td></tr>
   <tr><td>Engage</td><td>Interactive activities, cases, simulations</td><td>Discussions, collaboration, demonstrations</td></tr>
   <tr><td>Support</td><td>Embedded guidance, exemplars, feedback, faculty communication</td><td>Direct faculty interaction, guided practice, online follow-up</td></tr>
+  <tr><td>Apply</td><td>Workplace tasks, cases, and simulations completed on the learner’s own schedule</td><td>Live collaborative problem-solving and workplace projects discussed in session</td></tr>
   <tr><td>Assess</td><td>Frequent formative checks and authentic demonstrations</td><td>In-person or online formative and summative assessment</td></tr>
   <tr><td>Transfer</td><td>Workplace applications, projects, reflection</td><td>Applied projects, simulations, collaborative problem-solving</td></tr>
 </table>
+<p style="font-size:13.5px;color:var(--ink-soft)"><b>Improve</b> is not a delivery phase but a continuous wrapper: across both modalities, course data and feedback are reviewed each term, and content, accessibility, and — in hybrid — the coordination of online and in-person components are updated accordingly.</p>
 <p style="font-size:13.5px;color:var(--ink-soft)"><b>Design-integrity note</b>: asynchronous ≠ independent content consumption. A course of readings, recorded lectures, and assignments alone does not provide a learning experience. Hybrid courses are integrated, not parallel — online and in-person each carry a distinct instructional purpose.</p>
 
 <!-- MODULE CYCLE -->
@@ -488,16 +503,16 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
 <h2 class="section">Research foundation</h2>
 <p class="lead">Deliberately limited to frameworks with distinct, complementary contributions.</p>
 <table class="mx">
-  <tr><th>Framework</th><th>Contribution</th><th>Priority</th></tr>
-  <tr><td>Backward Design / Constructive Alignment</td><td>Outcomes, instruction, assessment work together</td><td>Essential</td></tr>
-  <tr><td>Cognitive Load Theory</td><td>Content organization, sequencing, presentation</td><td>Essential</td></tr>
-  <tr><td>Universal Design for Learning 3.0</td><td>Inclusive, accessible, flexible design</td><td>Essential</td></tr>
-  <tr><td><b>Community of Inquiry</b></td><td>Teaching, social &amp; cognitive presence in online learning — the shared spine</td><td>Essential</td></tr>
-  <tr><td>Self-Regulated Learning</td><td>Independent learning capability and learner agency</td><td>Essential</td></tr>
-  <tr><td>Active Learning / ICAP</td><td>Cognitively engaging experiences</td><td>Essential</td></tr>
-  <tr><td>Transfer of Learning</td><td>Application beyond the immediate context</td><td>Essential</td></tr>
-  <tr><td>Situated Learning &amp; Communities of Practice</td><td>Why workplace-anchored, apprenticeship-style learning works; cognitive apprenticeship as a design method</td><td>Essential</td></tr>
-  <tr><td>Experiential Learning</td><td>Additional guidance for practice and authentic application</td><td>Supporting</td></tr>
+  <tr><th>Framework</th><th>Contribution</th></tr>
+  <tr><td>Backward Design / Constructive Alignment</td><td>Outcomes, instruction, assessment work together</td></tr>
+  <tr><td>Cognitive Load Theory</td><td>Content organization, sequencing, presentation</td></tr>
+  <tr><td>Universal Design for Learning 3.0</td><td>Inclusive, accessible, flexible design</td></tr>
+  <tr><td><b>Community of Inquiry</b></td><td>Teaching, social &amp; cognitive presence in online learning — the shared spine</td></tr>
+  <tr><td>Self-Regulated Learning</td><td>Independent learning capability and learner agency</td></tr>
+  <tr><td>Active Learning / ICAP</td><td>Cognitively engaging experiences</td></tr>
+  <tr><td>Transfer of Learning</td><td>Application beyond the immediate context</td></tr>
+  <tr><td>Situated Learning &amp; Communities of Practice</td><td>Why workplace-anchored, apprenticeship-style learning works; cognitive apprenticeship as a design method</td></tr>
+  <tr><td>Experiential Learning</td><td>Additional guidance for practice and authentic application</td></tr>
 </table>
 
 <!-- SCHOLARLY NOTES -->
@@ -528,6 +543,9 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
 </div>
 
 <!-- 1 ACTIVATE / CONNECT -->
+
+<div class="stage">
+<div class="stage-label">CONNECT</div>
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -550,8 +568,9 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Expected development:</b> a meaningful starting point for incorporating new information into existing knowledge structures.</div>
   </div>
 </details>
-
-<!-- 2 ACQUIRE / EXPLORE -->
+</div>
+<div class="stage">
+<div class="stage-label">EXPLORE</div>
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -574,8 +593,6 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Expected development:</b> initial mental representations and the conceptual footing for deeper understanding.</div>
   </div>
 </details>
-
-<!-- 3 CONSTRUCT / EXPLORE -->
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -598,8 +615,9 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Expected development:</b> coherent conceptual understanding rather than accumulated disconnected facts.</div>
   </div>
 </details>
-
-<!-- 4 PRACTICE -->
+</div>
+<div class="stage">
+<div class="stage-label">PRACTICE</div>
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -622,8 +640,6 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Expected development:</b> stronger retention, improved performance, growing independence.</div>
   </div>
 </details>
-
-<!-- 5 INTERACT -->
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -646,8 +662,9 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Expected development:</b> more refined understanding through explanation, dialogue, and engagement with difference.</div>
   </div>
 </details>
-
-<!-- 6 REGULATE -->
+</div>
+<div class="stage cont">
+<div class="stage-label cont">RUNS THROUGHOUT</div>
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -670,8 +687,9 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Expected development:</b> the ability to manage one’s own learning and make increasingly effective learning decisions.</div>
   </div>
 </details>
-
-<!-- 7 INTEGRATE & TRANSFER -->
+</div>
+<div class="stage">
+<div class="stage-label">DEMONSTRATE → TRANSFER</div>
 <details class="dim">
   <summary>
     <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg>
@@ -694,8 +712,7 @@ table.mx th{background:var(--accent-soft);color:var(--accent);font-size:12.5px;t
     <div class="inst"><b>Expected development:</b> the ability to retain, integrate, generalize, and apply knowledge beyond the course.</div>
   </div>
 </details>
-
-<!-- CONDITIONS -->
+</div>
 <h2 class="section">Conditions that influence learning</h2>
 <p class="lead">These operate across every process above — foundational influences, not additional stages. Several echo the Instructional Model’s cross-cutting principles.</p>
 <table class="mx">
